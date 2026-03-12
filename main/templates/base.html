@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="{{ current_lang }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{{ t.site_title }}{% endblock %}</title>
+    <meta name="description" content="{{ t.site_description }}">
+    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    {% if messages %}
+    <div class="container" style="margin-top: 100px; position: fixed; z-index: 9999; width: 100%;">
+        {% for message in messages %}
+            <div class="card" style="background: var(--accent-blue); color: white; padding: 15px; border-radius: 12px; text-align: center; border: none;">
+                {{ message }}
+            </div>
+        {% endfor %}
+    </div>
+{% endif %}
+
+
+    {% include 'includes/header.html' %} <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    {% include 'includes/footer.html' %}
+    <script src="{% static 'js/main.js' %}"></script>
+</body>
+</html>

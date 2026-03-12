@@ -1,0 +1,35 @@
+{% load static %}
+
+<style>
+    header .logo {
+    font-family: var(--font-main);
+    font-weight: 400;
+    font-size: 25px;
+    letter-spacing: -0.04em;
+    text-decoration: none;
+    color: var(--text-white);
+    
+    font-feature-settings: 'blwf' on, 'cv09' on, 'cv03' on, 'cv04' on, 'cv11' on;
+    -webkit-font-feature-settings: 'blwf' on, 'cv09' on, 'cv03' on, 'cv04' on, 'cv11' on;
+}
+</style>
+
+<header>
+    <div class="container nav-container">
+        <a href="/" class="logo">SCHULTER</a>
+        <nav>
+            <a href="/#about">{{ t.nav_about }}</a>
+            <a href="/#services">{{ t.nav_services }}</a>
+            <a href="/#pricing">{{ t.nav_pricing }}</a>
+            <a href="{% url 'contact' %}" class="btn btn-primary" style="padding: 10px 20px; margin-left: 20px;">{{ t.nav_contact }}</a>
+            
+            <div class="lang-switcher" style="display: inline-flex; margin-left: 30px; gap: 10px; font-size: 14px; font-weight: 500;">
+                <a href="?lang=en" style="color: {% if current_lang == 'en' %}var(--accent-blue){% else %}white{% endif %}; text-decoration: none;">EN</a>
+                <span style="color: rgba(255,255,255,0.3);">|</span>
+                <a href="?lang=ru" style="color: {% if current_lang == 'ru' %}var(--accent-blue){% else %}white{% endif %}; text-decoration: none;">RU</a>
+                <span style="color: rgba(255,255,255,0.3);">|</span>
+                <a href="?lang=uz" style="color: {% if current_lang == 'uz' %}var(--accent-blue){% else %}white{% endif %}; text-decoration: none;">UZ</a>
+            </div>
+        </nav>
+    </div>
+</header>

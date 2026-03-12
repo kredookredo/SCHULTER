@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{{ t.privacy_title_meta }}{% endblock %}
+
+{% block content %}
+<section style="padding-top: 160px; padding-bottom: 100px;">
+    <div class="container" style="max-width: 800px;">
+        <h1 style="font-size: 48px; margin-bottom: 40px;">{{ t.privacy_h1 }}</h1>
+        
+        <div class="policy-content" style="color: var(--text-muted); line-height: 1.8;">
+            <p style="margin-bottom: 24px;">{{ t.privacy_last_updated }}</p>
+            
+            <h4 style="color: var(--text-main); margin-top: 40px;">{{ t.privacy_section_1_title }}</h4>
+            <p>{{ t.privacy_section_1_desc }}</p>
+
+            <h4 style="color: var(--text-main); margin-top: 40px;">{{ t.privacy_section_2_title }}</h4>
+            <p>{{ t.privacy_section_2_desc }}</p>
+
+            <h4 style="color: var(--text-main); margin-top: 40px;">{{ t.privacy_section_3_title }}</h4>
+            <p>{{ t.privacy_section_3_desc }}</p>
+
+            <h4 style="color: var(--text-main); margin-top: 40px;">{{ t.privacy_section_4_title }}</h4>
+            <p>{{ t.privacy_section_4_desc }} <strong>{{ t.privacy_contact_email }}</strong></p>
+        </div>
+
+        <div style="margin-top: 60px;">
+            <a href="/" class="btn btn-secondary">← {{ t.privacy_back_to_home }}</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

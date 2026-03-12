@@ -1,0 +1,602 @@
+{% extends 'base.html' %}
+{% load static %}
+
+
+{% block title %}SCHULTER — {{ t.hero_title }}{% endblock %}
+
+{% block content %}
+
+<section id="hero" class="hero-section">
+    <div class="hero-bg">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="{% static 'videos/hero-bg.mp4' %}" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="container reveal hero-content-center">
+        <div style="margin-bottom: 24px; font-size: 12px; letter-spacing: 0.15em; color: rgba(255,255,255,0.6); text-transform: uppercase;">
+            {{ t.hero_tag }}
+        </div>
+        
+        <h1>{{ t.hero_title }}</h1>
+        
+        <p class="hero-subtext">
+            {{ t.hero_subtitle }}
+        </p>
+        
+        <div class="hero-actions">
+            <a href="#services" class="btn btn-primary">{{ t.hero_btn }}</a>
+
+            <div class="trusted-badge">
+                <div class="avatars">
+                    <div class="avatar-circle" style="background-image: url('{% static 'images/avatar1.webp' %}');"></div>
+                    <div class="avatar-circle" style="background-image: url('{% static 'images/avatar2.webp' %}');"></div>
+                    <div class="avatar-circle" style="background-image: url('{% static 'images/avatar3.webp' %}');"></div>
+                </div>
+                <div class="trusted-text">
+                    <span class="trusted-label">{{ t.trusted_label }}</span>
+                    <span class="trusted-stars">★★★★★ 5.0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="reveal section-padding">
+    <div class="container">
+        
+        <div class="grid-2 align-center" style="margin-bottom: 80px;">
+            
+            <div class="chart-wrapper">
+                <div class="chart-container">
+                    <div class="chart-col">
+                        <div class="bar" style="--h: 40%;"></div>
+                        <div class="bar-label">{{ t.chart_analysis }}</div>
+                    </div>
+                    <div class="chart-col">
+                        <div class="bar" style="--h: 65%;"></div>
+                        <div class="bar-label">{{ t.chart_market }}</div>
+                    </div>
+                    <div class="chart-col center-bar"> <div class="bar" style="--h: 50%;"></div>
+                        <div class="bar-label">{{ t.chart_growth }}</div>
+                    </div>
+                    <div class="chart-col">
+                        <div class="bar" style="--h: 85%;"></div>
+                        <div class="bar-label">{{ t.chart_strategy }}</div>
+                    </div>
+                    <div class="chart-col">
+                        <div class="bar" style="--h: 60%;"></div>
+                        <div class="bar-label">{{ t.chart_planning }}</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-text">
+                <h6 href="#about-us" class="tagline tagliner">{{ t.about_tagline }}</h6>
+                <h2>{{ t.about_title }}</h2>
+                <p>{{ t.about_desc }}</p>
+                <a href="#focus" class="link-arrow">{{ t.learn_more }} <span class="arrow">→</span></a>
+            </div>
+        </div>
+
+<div class="stats-grid">
+    <div class="stat-card">
+        <div class="card-dots">
+            <svg width="40" height="8" viewBox="0 0 40 8" fill="none">
+                <circle cx="4" cy="4" r="3" fill="var(--accent-blue)"/>
+                <circle cx="14" cy="4" r="3" fill="rgba(255,255,255,0.1)"/>
+                <circle cx="24" cy="4" r="3" fill="rgba(255,255,255,0.1)"/>
+                <circle cx="34" cy="4" r="3" fill="rgba(255,255,255,0.1)"/>
+            </svg>
+        </div>
+        <div class="stat-number-wrapper"><span class="counter" data-target="32">0</span>%</div>
+        <div class="stat-label">{{ t.stat_ebitda }}</div>
+    </div>
+    
+    <div class="stat-card">
+        <div class="card-dots">
+            <svg width="40" height="8" viewBox="0 0 40 8" fill="none">
+                <circle cx="4" cy="4" r="3" fill="var(--accent-blue)"/>
+                <circle cx="14" cy="4" r="3" fill="var(--accent-blue)"/>
+                <circle cx="24" cy="4" r="3" fill="rgba(255,255,255,0.1)"/>
+                <circle cx="34" cy="4" r="3" fill="rgba(255,255,255,0.1)"/>
+            </svg>
+        </div>
+        <div class="stat-number-wrapper"><span class="counter" data-target="12">0</span></div>
+        <div class="stat-label">{{ t.stat_industries }}</div>
+    </div>
+
+    <div class="stat-card">
+        <div class="card-dots">
+            <svg width="40" height="8" viewBox="0 0 40 8" fill="none">
+                <circle cx="4" cy="4" r="3" fill="var(--accent-blue)"/>
+                <circle cx="14" cy="4" r="3" fill="var(--accent-blue)"/>
+                <circle cx="24" cy="4" r="3" fill="var(--accent-blue)"/>
+                <circle cx="34" cy="4" r="3" fill="rgba(255,255,255,0.1)"/>
+            </svg>
+        </div>
+        <div class="stat-number-wrapper"><span class="counter" data-target="90">0</span>%</div>
+        <div class="stat-label">{{ t.stat_outcomes }}</div>
+    </div>
+
+    <div class="stat-card">
+        <div class="card-dots">
+            <svg width="40" height="8" viewBox="0 0 40 8" fill="none">
+                <circle cx="4" cy="4" r="3" fill="var(--accent-blue)"/>
+                <circle cx="14" cy="4" r="3" fill="var(--accent-blue)"/>
+                <circle cx="24" cy="4" r="3" fill="var(--accent-blue)"/>
+                <circle cx="34" cy="4" r="3" fill="var(--accent-blue)"/>
+            </svg>
+        </div>
+        <div class="stat-number-wrapper"><span class="counter" data-target="40">0</span>x</div>
+        <div class="stat-label">{{ t.stat_kpi }}</div>
+    </div>
+</div>
+
+    </div>
+</section>
+
+<section id="methods" class="reveal section-padding" style="border-top: 1px solid var(--border-color);">
+    <div class="container">
+        <h6 class="tagline tagliner">{{ t.methods_tagline }}</h6>
+        <h2 style="max-width: 800px; margin-bottom: 80px;">{{ t.methods_title }}</h2>
+        
+        <div class="methods-grid">
+            
+            <div class="method-card col-left">
+                <div class="method-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="20" x2="18" y2="10"></line>
+                        <line x1="12" y1="20" x2="12" y2="4"></line>
+                        <line x1="6" y1="20" x2="6" y2="14"></line>
+                    </svg>
+                </div>
+                <h4>{{ t.method_data_title }}</h4>
+                <p class="method-subtitle">{{ t.method_data_subtitle }}</p>
+                <p class="method-desc">{{ t.method_data_desc }}</p>
+            </div>
+
+            <div class="method-card col-center">
+                <div class="method-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                    </svg>
+                </div>
+                <h4>{{ t.method_hands_title }}</h4>
+                <p class="method-subtitle">{{ t.method_hands_subtitle }}</p>
+                <p class="method-desc">{{ t.method_hands_desc }}</p>
+            </div>
+
+            <div class="method-card col-right">
+                <div class="method-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                        <polyline points="17 6 23 6 23 12"></polyline>
+                    </svg>
+                </div>
+                <h4>{{ t.method_future_title }}</h4>
+                <p class="method-subtitle">{{ t.method_future_subtitle }}</p>
+                <p class="method-desc">{{ t.method_future_desc }}</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="services" class="section-padding reveal">
+    <div class="container">
+        
+        <div style="margin-bottom: 80px;">
+            <h6 class="tagline tagliner">{{ t.services_tagline }}</h6>
+            <h2 style="max-width: 800px;">{{ t.services_title }}</h2>
+        </div>
+
+        <div class="services-list">
+            
+            <div class="service-item-expandable">
+                <div class="service-header">
+                    <div class="s-left">
+                        <span class="s-number">/ 001</span>
+                        <h3 class="s-title">{{ t.service_1_title }}</h3>
+                    </div>
+                    <div class="s-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </div>
+                </div>
+                <div class="service-body">
+                    <div class="service-body-inner">
+                        <div class="service-img-wrapper">
+                            <img src="{% static 'images/service-1.webp' %}" alt="{{ t.service_1_title }}" class="s-img">
+                        </div>
+                        <div class="service-text-wrapper">
+                            <p>{{ t.service_1_text }}</p>
+                            <div class="service-tags">
+                                <span>{{ t.tag_strategy }}</span><span>{{ t.tag_roadmap }}</span><span>{{ t.tag_growth }}</span><span>{{ t.tag_planning }}</span><span>{{ t.tag_analysis }}</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-item-expandable">
+                <div class="service-header">
+                    <div class="s-left">
+                        <span class="s-number">/ 002</span>
+                        <h3 class="s-title">{{ t.service_2_title }}</h3>
+                    </div>
+                    <div class="s-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </div>
+                </div>
+                <div class="service-body">
+                    <div class="service-body-inner">
+                        <div class="service-img-wrapper">
+                            <img src="{% static 'images/service-2.webp' %}" alt="{{ t.service_2_title }}" class="s-img">
+                        </div>
+                        <div class="service-text-wrapper">
+                            <p>{{ t.service_2_text }}</p>
+                            <div class="service-tags">
+                                <span>{{ t.tag_efficiency }}</span><span>{{ t.tag_processes }}</span><span>{{ t.tag_performance }}</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-item-expandable">
+                <div class="service-header">
+                    <div class="s-left">
+                        <span class="s-number">/ 003</span>
+                        <h3 class="s-title">{{ t.service_3_title }}</h3>
+                    </div>
+                    <div class="s-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </div>
+                </div>
+                <div class="service-body">
+                    <div class="service-body-inner">
+                        <div class="service-img-wrapper">
+                            <img src="{% static 'images/service-3.webp' %}" alt="{{ t.service_3_title }}" class="s-img">
+                        </div>
+                        <div class="service-text-wrapper">
+                            <p>{{ t.service_3_text }}</p>
+                            <div class="service-tags">
+                                <span>{{ t.tag_transformation }}</span><span>{{ t.tag_change }}</span><span>{{ t.tag_digital }}</span><span>{{ t.tag_strategy }}</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-item-expandable">
+                <div class="service-header">
+                    <div class="s-left">
+                        <span class="s-number">/ 004</span>
+                        <h3 class="s-title">{{ t.service_4_title }}</h3>
+                    </div>
+                    <div class="s-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </div>
+                </div>
+                <div class="service-body">
+                    <div class="service-body-inner">
+                        <div class="service-img-wrapper">
+                            <img src="{% static 'images/service-4.webp' %}" alt="{{ t.service_4_title }}" class="s-img">
+                        </div>
+                        <div class="service-text-wrapper">
+                            <p>{{ t.service_4_text }}</p>
+                            <div class="service-tags">
+                                <span>{{ t.tag_innovation }}</span><span>{{ t.tag_growth }}</span><span>{{ t.tag_product }}</span><span>{{ t.tag_strategy }}</span><span>{{ t.tag_market }}</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="services-footer-images">
+            <div class="image-card">
+                <img src="{% static 'images/card1.webp' %}" class="card-bg-img">
+                <div class="card-overlay"></div>
+                <div class="card-text-content">
+                    <h4>{{ t.card_1_title }}</h4>
+                    <p>{{ t.card_1_text }}</p>
+                    <a href="#focus" class="btn-text-white">{{ t.learn_more }} →</a>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <img src="{% static 'images/card2.webp' %}" class="card-bg-img">
+                <div class="card-overlay"></div>
+                <div class="card-text-content">
+                    <h4>{{ t.card_2_title }}</h4>
+                    <p>{{ t.card_2_text }}</p>
+                    <a href="{% url 'contact' %}" class="btn-text-white">{{ t.get_in_touch }} →</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="process" class="section-padding" style="position: relative; overflow: hidden;">
+    <div class="container">
+        <h6 class="tagline tagliner">{{ t.process_tagline }}</h6>
+        <h2 style="max-width: 800px; margin: 0 auto 100px auto; text-align: center;">
+            {{ t.process_title }}
+        </h2>
+        
+        <div class="timeline-wrapper">
+            
+            <div class="timeline-line">
+                <svg id="snake-svg" width="140" height="100%" style="overflow: visible;">
+                    <path id="snake-track" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="3"></path>
+                    <path id="snake-fill" fill="none" stroke="var(--accent-blue)" stroke-width="3"></path>
+                </svg>
+            </div>
+
+            <div class="timeline-steps" id="process-steps-container">
+                <div class="timeline-item step-right"><div class="timeline-content">
+                    <div class="step-number">01</div><h3>{{ t.process_step_1_title }}</h3><p>{{ t.process_step_1_text }}</p>
+                </div></div>
+                <div class="timeline-item step-left"><div class="timeline-content">
+                    <div class="step-number">02</div><h3>{{ t.process_step_2_title }}</h3><p>{{ t.process_step_2_text }}</p>
+                </div></div>
+                <div class="timeline-item step-right"><div class="timeline-content">
+                    <div class="step-number">03</div><h3>{{ t.process_step_3_title }}</h3><p>{{ t.process_step_3_text }}</p>
+                </div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="focus" class="section-padding reveal">
+    <div class="container">
+        
+        <div style="margin-bottom: 60px;">
+            <h6 class="tagline tagliner">{{ t.focus_tagline }}</h6>
+            <h2 style="max-width: 900px;">{{ t.focus_title }}</h2>
+        </div>
+
+        <div class="focus-grid">
+            <div class="focus-card">
+                <div class="focus-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+                </div>
+                <h3>{{ t.focus_1_title }}</h3>
+                <p class="focus-subtitle">{{ t.focus_1_subtitle }}</p>
+                <p class="focus-desc">{{ t.focus_1_desc }}</p>
+            </div>
+
+            <div class="focus-card">
+                <div class="focus-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path></svg>
+                </div>
+                <h3>{{ t.focus_2_title }}</h3>
+                <p class="focus-subtitle">{{ t.focus_2_subtitle }}</p>
+                <p class="focus-desc">{{ t.focus_2_desc }}</p>
+            </div>
+
+            <div class="focus-card">
+                <div class="focus-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                </div>
+                <h3>{{ t.focus_3_title }}</h3>
+                <p class="focus-subtitle">{{ t.focus_3_subtitle }}</p>
+                <p class="focus-desc">{{ t.focus_3_desc }}</p>
+            </div>
+        </div>
+
+       <div class="partnership-full-video" style="margin-top: 60px;">
+    
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="{% static 'videos/hero-bg.mp4' %}" type="video/mp4">
+    </video>
+    
+    <div class="video-overlay-dark"></div>
+    
+    <div class="partnership-overlay-content">
+        <h3>{{ t.partnership_title }}</h3>
+        
+        <div class="tags-row" style="justify-content: center;">
+            <span class="tag-pill">{{ t.tag_trusted_partner }}</span>
+            <span class="tag-pill">{{ t.tag_collaborative }}</span>
+            <span class="tag-pill">{{ t.tag_lasting_value }}</span>
+        </div>
+
+        <p>{{ t.partnership_desc }}</p>
+        
+        <a href="{% url 'contact' %}" class="btn btn-primary" style="background: white; color: var(--accent-blue); border: none; margin-top: 20px;">{{ t.apply_now }}</a>
+    </div>
+</div>
+
+    </div>
+</section>
+
+<section id="logos" class="section-padding" style="padding: 60px 0; border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+        <p class="tagline" style="text-align: center; margin-bottom: 50px;">{{ t.trusted_by }}</p>
+        
+        <div class="marquee-wrapper">
+            <div class="marquee-track">
+                
+                <div class="logo-group">
+                    <div class="partner-logo">
+                        <img src="{% static 'images/logo1.svg' %}" alt="Partner 1">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="{% static 'images/logo2.svg' %}" alt="Partner 1">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="{% static 'images/logo3.svg' %}" alt="Partner 3">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="{% static 'images/logo4.svg' %}" alt="Partner 4">
+                    </div>
+                </div>
+
+                <div class="logo-group">
+                    <div class="partner-logo">
+                        <img src="{% static 'images/logo1.svg' %}" alt="Partner 1">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="{% static 'images/logo2.svg' %}" alt="Partner 2">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="{% static 'images/logo3.svg' %}" alt="Partner 3">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="{% static 'images/logo4.svg' %}" alt="Partner 4">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="pricing" class="section-padding reveal">
+    <div class="container">
+        <div style="margin-bottom: 60px; text-align: center;">
+             <h6 class="tagline tagliner">{{ t.pricing_tagline }}</h6>
+             <h2>{{ t.pricing_title }}</h2>
+        </div>
+
+        <div class="pricing-split-container">
+            
+            <div class="pricing-main-card">
+                <div class="popular-badge">{{ t.pricing_badge }}</div>
+                
+                <h6 class="price-label-small">{{ t.pricing_label }}</h6>
+                
+                <div class="price-large-text">
+                    {{ t.pricing_range }}
+                </div>
+                
+                <p class="price-desc">{{ t.pricing_desc }}</p>
+                
+                <a href="{% url 'contact' %}" class="btn btn-primary btn-block">{{ t.pricing_btn }}</a>
+                
+                <p class="guarantee-text">
+                    {{ t.pricing_guarantee }}
+                </p>
+            </div>
+
+            <div class="pricing-features-card">
+                <h3>{{ t.pricing_included }}</h3>
+                <ul class="feature-list-styled">
+                    <li>
+                        <div class="check-icon-circle">
+                            <svg width="12" height="10" viewBox="0 0 14 10" fill="none"><path d="M1 5L5 9L13 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <span>{{ t.pricing_feature_1 }}</span>
+                    </li>
+                    <li>
+                        <div class="check-icon-circle">
+                            <svg width="12" height="10" viewBox="0 0 14 10" fill="none"><path d="M1 5L5 9L13 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <span>{{ t.pricing_feature_2 }}</span>
+                    </li>
+                    <li>
+                        <div class="check-icon-circle">
+                            <svg width="12" height="10" viewBox="0 0 14 10" fill="none"><path d="M1 5L5 9L13 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <span>{{ t.pricing_feature_3 }}</span>
+                    </li>
+                    <li>
+                        <div class="check-icon-circle">
+                            <svg width="12" height="10" viewBox="0 0 14 10" fill="none"><path d="M1 5L5 9L13 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <span>{{ t.pricing_feature_4 }}</span>
+                    </li>
+                    <li>
+                        <div class="check-icon-circle">
+                            <svg width="12" height="10" viewBox="0 0 14 10" fill="none"><path d="M1 5L5 9L13 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <span>{{ t.pricing_feature_5 }}</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="faq" class="section-padding reveal">
+    <div class="container">
+        
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h6 class="tagline tagliner">{{ t.faq_tagline }}</h6>
+            <h2 style="max-width: 800px; margin: 0 auto;">{{ t.faq_title }}</h2>
+        </div>
+
+        <div class="faq-wrapper">
+            
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>{{ t.faq_q1 }}</h4>
+                    <div class="faq-icon">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 0V14M0 7H14" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                </div>
+                <div class="faq-answer">
+                    <p>{{ t.faq_a1 }}</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>{{ t.faq_q2 }}</h4>
+                    <div class="faq-icon">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 0V14M0 7H14" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                </div>
+                <div class="faq-answer">
+                    <p>{{ t.faq_a2 }}</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>{{ t.faq_q3 }}</h4>
+                    <div class="faq-icon">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 0V14M0 7H14" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                </div>
+                <div class="faq-answer">
+                    <p>{{ t.faq_a3 }}</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>{{ t.faq_q4 }}</h4>
+                    <div class="faq-icon">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 0V14M0 7H14" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                </div>
+                <div class="faq-answer">
+                    <p>{{ t.faq_a4 }}</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>{{ t.faq_q5 }}</h4>
+                    <div class="faq-icon">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 0V14M0 7H14" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                </div>
+                <div class="faq-answer">
+                    <p>{{ t.faq_a5 }}</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}
